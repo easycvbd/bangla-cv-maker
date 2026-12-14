@@ -1,66 +1,37 @@
-# Bangla CV Maker — Easy CV BD | বাংলা সিভি মেকার
+# বাংলা সিভি মেকার — জীবনবৃত্তান্ত ফরম্যাট | Easy CV BD
 
-**Bangla CV maker online for Bangladesh.** Create a professional বাংলা জীবন বৃত্তান্ত (Bangla biodata / Bangla resume) with Easy CV BD, preview it live and download a print-ready PDF. This repository is a public demo and guide only — no source code, no copied site code.
+সরকারি চাকরি, স্কুল-কলেজ কিংবা স্থানীয় প্রতিষ্ঠানে আবেদনের জন্য **বাংলা জীবন বৃত্তান্ত** দরকার হলে Easy CV BD-এর বাংলা সিভি মেকার দিয়ে অ্যাকাউন্ট ছাড়াই শুরু করুন। চার ধাপে ব্যক্তিগত তথ্য, শিক্ষাগত যোগ্যতা, অভিজ্ঞতা ও দক্ষতা বসিয়ে **live preview** দেখে print-ready সিভি তৈরি করা যায়।
 
-**অনলাইন বাংলা সিভি মেকার বাংলাদেশের জন্য।** Easy CV BD দিয়ে প্রফেশনাল বাংলা জীবন বৃত্তান্ত তৈরি করুন, লাইভ প্রিভিউ দেখুন এবং প্রিন্ট-রেডি PDF ডাউনলোড করুন। এই রিপোজিটরি শুধু পাবলিক ডেমো ও গাইড — এখানে কোনো সোর্স কোড বা সাইটের কপি করা কোড নেই।
+👉 **[বাংলা সিভি তৈরি শুরু করুন](https://easycvbd.com/bangla_cv.php)**
 
-## Live tool / লাইভ টুল
+## ফরম্যাটে যা যা রাখা যায়
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/bangla_cv.php**
+- **ব্যক্তিগত তথ্য** — ছবি, নাম, নিজের সম্পর্কে সংক্ষিপ্ত বর্ণনা, পিতা-মাতার নাম, জন্ম তারিখ, ধর্ম, লিঙ্গ ও রক্তের গ্রুপ
+- **পরিচয় ও যোগাযোগ** — জাতীয়তা, জাতীয় পরিচয়পত্র নম্বর, উচ্চতা-ওজন, মোবাইল, ইমেইল এবং প্রয়োজনে LinkedIn/GitHub
+- **ঠিকানা** — বর্তমান ও স্থায়ী ঠিকানা, বিভাগ-জেলা-উপজেলা অনুযায়ী সাজানো
+- **শিক্ষা ও অভিজ্ঞতা** — পরীক্ষা, প্রতিষ্ঠান, বিভাগ ও ফলাফলের পাশাপাশি কর্ম-অভিজ্ঞতা, skills ও reference
+- **Template ও live preview** — তথ্য লিখতে লিখতেই ডিজাইন বদলে চূড়ান্ত রূপ যাচাই করা যায়
+- **Print সুবিধা** — ফ্রি print-এর পাশাপাশি HD print অপশনও রয়েছে
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## চার ধাপে তৈরি
 
-## Features (English)
+1. **ব্যক্তিগত তথ্য** পূরণ করুন ও ছবি যোগ করুন।
+2. **শিক্ষাগত যোগ্যতা** ধারাবাহিকভাবে বসান।
+3. **অভিজ্ঞতা ও দক্ষতা** লিখে reference যোগ করুন।
+4. **Preview দেখে print/download** করুন।
 
-- Full Bangla CV / জীবন বৃত্তান্ত format for government and private jobs
-- Personal details, education, experience, skills and reference sections in Bangla
-- Live preview while you type
-- Photo option for a complete biodata
-- Download as PDF and print
-- Works on mobile and computer, no software installation
+## কার কাজে লাগবে
 
-## ফিচারসমূহ (বাংলা)
+যাঁরা Word-এ বাংলা টাইপিং ও format মেলাতে গিয়ে সময় নষ্ট করেন, তাঁদের জন্য এই **বাংলা সিভি ফরম্যাট** সবচেয়ে সহজ পথ। মোবাইল থেকেও পূরণ করা যায়, তাই দোকানে গিয়ে সিভি বানানোর ঝামেলা থাকে না।
 
-- সরকারি ও বেসরকারি চাকরির জন্য সম্পূর্ণ বাংলা সিভি / জীবন বৃত্তান্ত ফরম্যাট
-- ব্যক্তিগত তথ্য, শিক্ষা, অভিজ্ঞতা, দক্ষতা ও রেফারেন্স — সব বাংলায়
-- লেখার সময় লাইভ প্রিভিউ দেখা যায়
-- সম্পূর্ণ বায়োডাটার জন্য ছবির অপশন
-- PDF ডাউনলোড করে প্রিন্ট করা যায়
-- মোবাইল ও কম্পিউটার দুটোতেই চলে, সফটওয়্যার ইনস্টল লাগে না
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**English CV-ও বানানো যাবে?**
+হ্যাঁ, English-এর জন্য [CV Maker](https://easycvbd.com/resume) আলাদাভাবে রয়েছে।
 
-1. Open the live Bangla CV tool above. / উপরের বাংলা সিভি টুল খুলুন।
-2. Fill in your details in Bangla. / বাংলায় আপনার তথ্য পূরণ করুন।
-3. Check the live preview. / লাইভ প্রিভিউ যাচাই করুন।
-4. Download the PDF and print or submit. / PDF ডাউনলোড করে প্রিন্ট বা জমা দিন।
+**ছবি ছাড়া সিভি হবে?**
+হবে, তবে সরকারি আবেদনে সাধারণত ছবিসহ জীবন বৃত্তান্ত চাওয়া হয় — বিজ্ঞপ্তির শর্ত দেখে নিন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: the live preview is available on the live tool page linked above. No screenshot file or source code is included in this demo repository.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ প্রিভিউ উপরের লাইভ টুল পেজে দেখা যাবে। এই ডেমো রিপোজিটরিতে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড রাখা হয়নি।
-
-## Keywords / কিওয়ার্ড
-
-bangla cv maker, bangla cv format, jibon bittanto, bangla biodata, bangla resume, বাংলা সিভি মেকার, বাংলা জীবন বৃত্তান্ত, জীবন বৃত্তান্ত ফরম্যাট, বাংলা বায়োডাটা, চাকরির আবেদন সিভি, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**Is the Bangla CV maker free to start?** Yes, you can start creating your Bangla CV online on Easy CV BD.
-
-**Is it suitable for government jobs?** Yes, the Bangla format follows the জীবন বৃত্তান্ত style commonly used for jobs in Bangladesh.
-
-**Can I download a PDF?** Yes, download a print-ready PDF from the live tool.
-
-**Does this repository contain source code?** No, it is a demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**বাংলা সিভি তৈরি শুরু করা কি ফ্রি?** হ্যাঁ, Easy CV BD-তে অনলাইনে বাংলা সিভি তৈরি শুরু করা যায়।
-
-**সরকারি চাকরির জন্য উপযোগী কি?** হ্যাঁ, এই বাংলা ফরম্যাট বাংলাদেশে চাকরির জন্য প্রচলিত জীবন বৃত্তান্ত স্টাইল অনুসরণ করে।
-
-**PDF ডাউনলোড করা যাবে কি?** হ্যাঁ, লাইভ টুল থেকে প্রিন্ট-রেডি PDF ডাউনলোড করা যায়।
-
-**এই রিপোজিটরিতে কি সোর্স কোড আছে?** না, এটি শুধু ডেমো/SEO গাইড।
+*Easy CV BD — বাংলা ও English CV, resume ও career tools: [easycvbd.com](https://easycvbd.com/)*
